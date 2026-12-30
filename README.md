@@ -2,14 +2,11 @@
 
 ### Transforming Healthcare Data into Meaningful Insights
 <br/>
-<br/>
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=0D9488&center=true&vCenter=true&width=750&lines=%F0%9F%8F%A5+Healthcare+Analytics+SQL+Project;%F0%9F%93%8A+Exploring+Healthcare+Data+with+MySQL;%F0%9F%92%A1+Turning+Data+into+Meaningful+Insights" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&duration=3000&pause=1000&color=0D9488&center=true&vCenter=true&width=800&lines=%F0%9F%8F%A5+Healthcare+Analytics+SQL+Project;%F0%9F%93%8A+Exploring+Healthcare+Data+with+MySQL;%F0%9F%92%A1+Turning+Data+into+Meaningful+Insights" alt="Typing SVG" />
 </p>
-
-<br/>
 
 
 ## 📌 About the Project
