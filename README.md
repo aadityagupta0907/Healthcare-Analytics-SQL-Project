@@ -1,13 +1,13 @@
+
 # 🏥 Healthcare Analytics | SQL Project
 
 ### Transforming Healthcare Data into Meaningful Insights
-<br/>
 
+<br/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&duration=3000&pause=1000&color=0D9488&center=true&vCenter=true&width=800&lines=%F0%9F%8F%A5+Healthcare+Analytics+SQL+Project;%F0%9F%93%8A+Exploring+Healthcare+Data+with+MySQL;%F0%9F%92%A1+Turning+Data+into+Meaningful+Insights" alt="Typing SVG" />
 </p>
-
 
 ## 📌 About the Project
 
@@ -35,7 +35,7 @@ The project focuses on applying SQL concepts to practical healthcare-related ana
 The main database consists of **6 interconnected tables**, representing different areas of healthcare operations.
 
 | Database Table | Purpose |
-|:---|:---|
+| :--- | :--- |
 | `patients` | Patient details and demographic information |
 | `doctors` | Doctor profiles, experience, and department details |
 | `departments` | Healthcare department information |
@@ -47,21 +47,34 @@ These tables are connected through primary keys and foreign keys to maintain rel
 
 ---
 
+## 🗺️ Entity Relationship Diagram
+
+The following ER diagram illustrates the database structure, including the six tables, their primary keys, foreign keys, and relationships.
+
+<p align="center">
+  <img src="Healthcare_ER_Diagram.png" alt="Healthcare Analytics Database Entity Relationship Diagram" width="900"/>
+</p>
+
+---
+
 ## 📊 Analysis & Key Areas
 
 The project covers multiple analytical areas using SQL.
 
 ### 👥 01. Patient Analysis
+
 - Retrieve patient records based on city.
 - Explore patient details and demographic information.
 - Identify patients based on their total paid amount.
 
 ### 🩺 02. Doctor & Appointment Analysis
+
 - Identify active doctors with more than 10 years of experience.
 - Calculate unique patients treated by each doctor.
 - Find doctors who have handled more than 8 appointments.
 
 ### 💳 03. Billing & Revenue Analysis
+
 - Analyse paid bills across different payment modes.
 - Calculate total net revenue by payment mode.
 - Identify the top 5 revenue-generating departments.
@@ -69,9 +82,11 @@ The project covers multiple analytical areas using SQL.
 - Review and update discounts for pending bills.
 
 ### 💊 04. Medication Analysis
+
 - Retrieve medications prescribed by doctors belonging to departments containing 'ology' in their names.
 
 ### 📈 05. Advanced SQL Analysis
+
 - Rank the top 3 earning patients within each city.
 - Create a doctor revenue view using paid billing records.
 - Implement a trigger to automatically assign discounts when a new bill has a NULL discount.
@@ -83,7 +98,7 @@ The project covers multiple analytical areas using SQL.
 This project demonstrates the practical use of several SQL concepts:
 
 | Category | Concepts |
-|:---|:---|
+| :--- | :--- |
 | Data Retrieval | SELECT, WHERE, DISTINCT, ORDER BY, LIMIT |
 | Filtering | AND, LIKE |
 | Aggregation | COUNT(), SUM(), GROUP BY |
@@ -99,11 +114,11 @@ This project demonstrates the practical use of several SQL concepts:
 
 ## 🧰 Tools & Technologies
 
-<p>
-  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-Query%20Language-0F766E?style=flat-square" />
-  <img src="https://img.shields.io/badge/VS%20Code-Code%20Editor-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-Version%20Control-181717?style=flat-square&logo=github&logoColor=white" />
+<p align="center">
+  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/SQL-Query%20Language-0F766E?style=flat-square" alt="SQL" />
+  <img src="https://img.shields.io/badge/VS%20Code-Code%20Editor-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/GitHub-Version%20Control-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
 - **MySQL:** Database creation, management, and query execution.
@@ -114,10 +129,16 @@ This project demonstrates the practical use of several SQL concepts:
 
 ## 📁 Repository Structure
 
+The repository is organised into separate SQL files to make database setup, analytical queries, and training practice easy to navigate.
+
 ```text
 Healthcare-Analytics-SQL-Project/
 │
-├── Healthcare_Analytics_Project.sql
+├── Healthcare_ER_Diagram.png
+│
+├── Healthcare_Database_Setup.sql
+│
+├── Healthcare_Analytics_Queries.sql
 │
 ├── Hospital_Training_Practice.sql
 │
@@ -125,10 +146,12 @@ Healthcare-Analytics-SQL-Project/
 ```
 
 | File | Description |
-|:---|:---|
-| `Healthcare_Analytics_Project.sql` | Main database setup, sample data, and healthcare analysis queries. |
-| `Hospital_Training_Practice.sql` | Separate SQL practice exercises using a training database. |
-| `README.md` | Project overview and documentation. |
+| :--- | :--- |
+| `Healthcare_ER_Diagram.png` | Visual representation of the healthcare database structure and table relationships. |
+| `Healthcare_Database_Setup.sql` | Contains database creation, six table structures, constraints, indexes, and sample datasets. |
+| `Healthcare_Analytics_Queries.sql` | Contains Q1–Q11 healthcare analysis queries covering patients, doctors, appointments, billing, revenue, and advanced SQL concepts. |
+| `Hospital_Training_Practice.sql` | Contains Q12 training practice with a separate database, two tables, sample records, and an INNER JOIN query. |
+| `README.md` | Project overview, objectives, database documentation, and execution instructions. |
 
 ---
 
@@ -136,12 +159,14 @@ Healthcare-Analytics-SQL-Project/
 
 1. Install MySQL on your system.
 2. Clone or download this repository.
-3. Open the main SQL file in MySQL Workbench or another compatible MySQL client.
-4. Review the database setup statements before execution.
-5. Execute the SQL script to create and populate the database.
-6. Run the analysis queries to explore the healthcare data.
+3. Open the SQL files in MySQL Workbench or another compatible MySQL client.
+4. Execute `Healthcare_Database_Setup.sql` first to create and populate the main healthcare database.
+5. Execute `Healthcare_Analytics_Queries.sql` to perform the Q1–Q11 analytical queries.
+6. Execute `Hospital_Training_Practice.sql` separately to explore the Q12 training exercise.
 
-**Important:** The main SQL script includes a database drop statement before database creation. Review this statement carefully to avoid deleting an existing database with the same name. The pending-bill discount update should also not be repeatedly executed on the same records.
+**Important:** The database setup script includes a database drop statement before database creation. Review this statement carefully to avoid deleting an existing database with the same name.
+
+The pending-bill discount update in the analytics queries should not be repeatedly executed on the same records, as it increases the existing discount by 5% each time.
 
 ---
 
@@ -174,6 +199,6 @@ The project uses sample data for educational and analytical purposes. It does no
 </p>
 
 <p align="center">
-  <b>Created by Aditya Gupta</b><br/>
+  <b> 👨‍💻 Created by Aditya Gupta</b><br/>
   <a href="https://github.com/aadityagupta0907">GitHub Profile</a>
 </p>
